@@ -1,0 +1,1 @@
+[{"op":"replace","path":"/replicas","value":9},{"op":"test","path":"/replicas","value":"9"}]

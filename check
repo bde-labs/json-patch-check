@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -v
+python3 -B -m json_patch_check --mode json-patch --patch samples/valid_patch.json --target samples/config_target.json --expected samples/expected_config.json
+python3 -B -m json_patch_check.cli --mode pointer --patch samples/rfc6901_pointers.json --target samples/config_target.json
