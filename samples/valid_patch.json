@@ -1,0 +1,1 @@
+[{"op":"test","path":"/replicas","value":2},{"op":"replace","path":"/replicas","value":4},{"op":"add","path":"/features/-","value":"metrics"},{"op":"replace","path":"/labels/note~01","value":"ready"}]

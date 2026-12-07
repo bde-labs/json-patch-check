@@ -1,0 +1,1 @@
+{"service": "catalog-api", "replicas": 2, "features": ["search", "cache"], "labels": {"env/tier": "staging", "note~1": "draft"}}
