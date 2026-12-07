@@ -46,3 +46,5 @@ This is an offline simulator. It does not modify input files, fetch remote docum
 ## Contributing
 
 Run `bash check` from the project directory. The checks use only the Python standard library.
+
+Questions and ideas are welcome in [Discussions](https://github.com/bde-labs/json-patch-check/discussions). Report bugs in [Issues](https://github.com/bde-labs/json-patch-check/issues).
